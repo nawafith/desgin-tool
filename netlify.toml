@@ -1,0 +1,13 @@
+[build]
+  publish = "outputs"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/analyze"
+  to = "/.netlify/functions/analyze"
+  status = 200
+
+[[redirects]]
+  from = "/api/inpaint"
+  to = "/.netlify/functions/inpaint"
+  status = 200
